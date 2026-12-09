@@ -39,6 +39,14 @@ Claude Code's own estimate).
 > internal quota endpoint — not part of the documented Anthropic-compatible API. That
 > endpoint can change without notice; everything else the plugin does is local.
 
+## Difference from the official glm-plan-usage
+
+Z.AI's official plugin collection ships [glm-plan-usage](https://github.com/zai-org/zai-coding-plugins) — a
+slash command (\`/glm-plan-usage:usage-query\`) that returns a usage snapshot on demand and requires Node.js.
+This plugin takes the complementary approach: the quota stays **always visible** in the status line and refreshes
+itself on prompt submit / turn end — no Node.js, no command to remember. The two can be used together: this one
+for background monitoring, the official one for on-demand detail.
+
 ## The line, piece by piece
 
 ```
