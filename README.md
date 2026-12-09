@@ -92,7 +92,7 @@ In short: **install → credentials → `statusLine` block → restart.** When i
 line under your prompt reads:
 
 ```
-● GLM-5.3-Flash | 5h ━━────── 36% 3h 12m · 7d ━━━━━───── 57% 3d 8h · context left 43% · $5.17
+● GLM-5.3-Flash | 5h ━━━─────── 36% 3h 12m · 7d ━━━━━───── 57% 3d 8h · context left 43% · $5.17
 ```
 
 **Step 1 — credentials.** Point a credentials file at your Z.AI token:
