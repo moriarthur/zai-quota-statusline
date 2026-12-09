@@ -317,6 +317,8 @@ executable, create `config.env` as above, then merge into `~/.claude/settings.js
 
 | File | Role |
 |---|---|
+| `.claude-plugin/plugin.json` | Plugin manifest — name, version and description as Claude Code shows them |
+| `.claude-plugin/marketplace.json` | Marketplace entry — what `claude plugin marketplace add moriarthur/zai-quota-statusline` reads |
 | `hooks/hooks.json` | Plugin hook registration (fast start-time sync, mid-session update re-sync, background first fetch, event-driven refresh) |
 | `CHANGELOG.md` | Release history |
 | `commands/refresh.md` | `/zai-quota-statusline:refresh` — force one fetch from the CLI |
@@ -326,6 +328,7 @@ executable, create `config.env` as above, then merge into `~/.claude/settings.js
 | `scripts/quota-hook.sh` | Hook wrapper: async-safe, PID-symlink lock, event-aware dedup, log + rotation |
 | `scripts/zai-statusline.sh` | Statusline renderer: model chip, 5h/7d bars, context-left, cost, self-healing nudges |
 | `scripts/jqsh` | Bundled jq-subset parser (python3); used automatically when `jq` is not installed |
+| `test.sh` | Test suite (`./test.sh`) — the same suite CI runs on every push |
 
 ## Security
 
